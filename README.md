@@ -68,7 +68,7 @@ I am an SAP & QA Specialist with a cross-functional background in **SAP ERP**, *
 
 ### 🏆 Featured Project & Award
 
-**🏷️ [SAP ABAP: Material Tag Management & SmartForms QR Integration](https://github.com/PD-Mek/ManageMaterialTag)** *(SAP S/4HANA | PP & MM)*
+**🏷️ [SAP ABAP: Material Tag Management & SmartForms QR Integration](https://github.com/PD-Mek/sap-abap-material-tag-management)** *(SAP S/4HANA | PP & MM)*
 - Solved production line label-picking errors by designing a custom master data table (`ZTPP_TAG_MAT`) with automatic audit trails to track physical label storage locations.
 - Built a 3-mode ABAP management report featuring Excel upload, `MARC` plant validation, color-coded ALV status reporting, and selective/bulk deletion.
 - Integrated dynamic tag lookup logic into **SAP SmartForms** to render both plain-text Tag Locations and scannable **QR Codes** on label issuance slips.
